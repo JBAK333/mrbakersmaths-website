@@ -52,7 +52,7 @@ function renderSheet() {
     return `<div class="q"><span class="n">${i + 1}</span><div class="qb">${body}</div></div>`;
   }).join('');
   $('#sheetPaper').innerHTML = `<div class="sheet">${head(tp, false)}<div class="qgrid" style="--cols:${cols(tp)}">${qs}</div>${foot()}</div>`;
-  const as = sheet.qs.map((q, i) => `<div class="q ans"><span class="n">${i + 1}</span><div class="qb"><div class="qs">${q.q}</div><div class="qa">${q.a.html}</div></div></div>`).join('');
+  const as = sheet.qs.map((q, i) => `<div class="q ans"><span class="n">${i + 1}</span><div class="qb"><div class="qs">${q.q}${q.eq ? ' =' : '<span class="arr">→</span>'}</div><div class="qa">${q.a.html}</div></div></div>`).join('');
   $('#ansPaper').innerHTML = `<div class="sheet">${head(tp, true)}<div class="qgrid" style="--cols:${tp.cols === 3 ? 3 : Math.max(cols(tp), 4)}">${as}</div>${foot()}</div>`;
 }
 
