@@ -57,7 +57,7 @@ function showQ() {
    <button class="btn primary" type="submit">Check</button></form>
    <div class="qz-fb" id="qzFb" aria-live="polite"></div>`;
   quiz.tries = 0;
-  const inp = $('#qzIn'); inp.focus({ preventScroll: true });
+  const inp = $('#qzIn'); if (window.MBMKeys) MBMKeys.attach(inp, skill, q.q, $('.qz-form')); inp.focus({ preventScroll: true });
   $('.qz-form').onsubmit = e => { e.preventDefault(); mark(); };
 }
 function mark() {

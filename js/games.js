@@ -72,7 +72,7 @@ function nextClock() {
   const R = run; let q; for (let k = 0; k < 10; k++) { q = M.oneQuestion(R.tp, lvT(R.score / 15), R.r, R.ctx); if (!R.q || q.q !== R.q.q) break; }
   R.q = q; R.lock = false;
   $('#gPlay').innerHTML = qPanel(q, R.ctx);
-  const inp = $('#gIn'); inp.focus({ preventScroll: true });
+  const inp = $('#gIn'); if (window.MBMKeys) MBMKeys.attach(inp, S.skill, q.q, $('.g-form')); inp.focus({ preventScroll: true });
   $('.g-form').onsubmit = e => { e.preventDefault(); if (R.lock || run !== R) return; const v = inp.value.trim(); if (!v) return;
     const res = q.a.check(v), fb = $('#gFb');
     if (res.close) { fb.className = 'g-fb close'; fb.textContent = res.msg; return; }
@@ -103,7 +103,7 @@ function nextLadder() {
   const R = run; let q; for (let k = 0; k < 10; k++) { q = M.oneQuestion(R.tp, lvT(R.rung / (RUNGS - 1)), R.r, R.ctx); if (!R.q || q.q !== R.q.q) break; }
   R.q = q; R.lock = false; R.tries = 0;
   $('#gPlay').innerHTML = qPanel(q, R.ctx);
-  const inp = $('#gIn'); inp.focus({ preventScroll: true });
+  const inp = $('#gIn'); if (window.MBMKeys) MBMKeys.attach(inp, S.skill, q.q, $('.g-form')); inp.focus({ preventScroll: true });
   $('.g-form').onsubmit = e => { e.preventDefault(); if (R.lock || run !== R) return; const v = inp.value.trim(); if (!v) return;
     const res = q.a.check(v), fb = $('#gFb');
     if (res.close) { fb.className = 'g-fb close'; fb.textContent = res.msg; return; }

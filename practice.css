@@ -257,3 +257,12 @@ sup{font-size:.7em;line-height:0}
 .app-plug{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-top:22px}
 @media (max-width:760px){.ghub{grid-template-columns:1fr}.gtile{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:12px}.gtile .gi{margin:0}.gtile>span:last-child{flex-basis:100%}.mgrid{grid-template-columns:repeat(3,1fr)}.mcard{font-size:18px;min-height:90px}.lad-wrap{grid-template-columns:70px 1fr;gap:12px}.stage{padding:18px}.gset .opt,.gset select{min-width:0;width:100%}.gset label{width:100%}}
 @media (max-width:420px){.mgrid{grid-template-columns:repeat(2,1fr)}}
+
+/* Maths key row (touch screens) */
+.kpad{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kpad button{min-width:46px;height:42px;padding:0 10px;border-radius:11px;border:1.5px solid var(--line);background:#fff;color:var(--brand);font-size:19px;font-weight:700;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.kpad button:active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.kpad .kdel{margin-left:auto;color:var(--muted)}
+.qz-form+.kpad,.g-form+.kpad{max-width:520px}
+.g-form+.kpad{margin:10px auto 0;justify-content:center}
+.g-form+.kpad .kdel{margin-left:0}

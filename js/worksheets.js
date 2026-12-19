@@ -66,6 +66,7 @@ function renderPractice() {
     <input type="text" inputmode="${/^(add|sub|mult|div|order)$/.test(tp.id) ? 'numeric' : 'text'}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Answer to question ${i + 1}"><div class="fb" aria-live="polite"></div></div>`).join('');
   const inputs = $$('#pgrid input');
   inputs.forEach((inp, i) => {
+    if (window.MBMKeys) MBMKeys.attach(inp, tp.id, sheet.qs[i].q);
     inp.addEventListener('input', () => { startTimer(); updateMeter(); inp.closest('.pq').classList.remove('ok', 'bad', 'close'); });
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const nx = inputs.slice(i + 1).find(x => !x.disabled); if (nx) nx.focus(); else checkAll(); } });
   });
