@@ -6,7 +6,7 @@ const LABEL = { '-': '−', '/': '/', ' ': 'space', '^2': 'x²', '^': 'xⁿ', '.
 const BASE = {
   intas: ['-'], intmd: ['-'], subst: ['-'], eq: ['-', '/'],
   simp: ['/', ' '], fracas: ['/', ' '], fracmd: ['/', ' '],
-  pct: ['.', '$'], round: ['.'],
+  pct: ['$'], round: [],
   like: ['VARS', '^2', '+', '-'], expand: ['VARS', '^2', '+', '-']
 };
 const bar = document.createElement('div');
@@ -47,6 +47,9 @@ window.MBMKeys = {
   // Attach to an input: keys depend on the skill and the letters in the question
   attach(input, skill, qHTML, after) {
     if (!touch) return;
+    // Number pad by default; the key row supplies − / space . $ and the letters
+    input.setAttribute('inputmode', 'decimal');
+    input.setAttribute('enterkeyhint', 'go');
     input.addEventListener('focus', () => show(input, keysFor(skill, qHTML), after));
     if (document.activeElement === input) show(input, keysFor(skill, qHTML), after);
   },
