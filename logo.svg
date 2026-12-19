@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Mr Baker's Maths">
+<rect width="140" height="140" rx="34" fill="#1F4D3A"/>
+<g fill="#F6CF6E"><rect x="33" y="43" width="28" height="8" rx="4"/><rect x="43" y="33" width="8" height="28" rx="4"/></g>
+<rect x="79" y="43" width="28" height="8" rx="4" fill="#FBF6EC"/>
+<g fill="#FBF6EC" transform="rotate(45 47 93)"><rect x="33" y="89" width="28" height="8" rx="4"/><rect x="43" y="79" width="8" height="28" rx="4"/></g>
+<g fill="#E9A53B"><rect x="79" y="89" width="28" height="8" rx="4"/><circle cx="93" cy="80" r="4.5"/><circle cx="93" cy="106" r="4.5"/></g>
+</svg>
