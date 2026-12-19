@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free maths worksheet generator | Mr Baker's Maths</title>
+<meta name="description" content="Free printable maths worksheets with answers for Years 3–10, plus online practice with instant marking.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mr Baker's Maths">
+<meta property="og:title" content="Free maths worksheet generator | Mr Baker&#x27;s Maths">
+<meta property="og:description" content="Free printable maths worksheets with answers for Years 3–10, plus online practice with instant marking.">
+<meta property="og:url" content="https://mrbakersmaths.com.au/worksheets.html">
+<meta property="og:image" content="https://mrbakersmaths.com.au/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/practice.css?v=1">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<header><div><a class="logo" href="/"><img src="/logo.svg" alt="">Mr Baker's <span>Maths</span></a><nav><a href="/#apps">Apps</a><a href="/worksheets.html">Worksheets</a><a href="/reviews.html">Reviews</a><a href="/games.html">Games</a><a href="/books.html">Books</a><a href="https://www.youtube.com/@mrbakersmaths">YouTube</a><a href="/support.html">Support</a></nav></div></header>
+<main class="tool">
+<div class="tool-intro"><div><p class="eyebrow">Free for students and teachers</p><h1>Worksheet generator</h1>
+<p class="lead">Choose a skill and get a fresh sheet of questions that builds from easy to hard. Print it with answers, or practise online with instant marking.</p></div>
+<div class="tool-links"><a class="btn ghost sm" href="/games.html">Play the maths games</a></div></div>
+<div class="ws">
+<aside class="panel" aria-label="Worksheet settings">
+<div class="step"><b>1</b>Choose a skill</div>
+<div id="skillList"></div>
+<hr>
+<div class="step"><b>2</b>Set it up</div>
+<div class="opt"><span>Level</span><div class="seg" id="levelSeg"></div></div>
+<div class="opt"><span>Questions</span><div class="seg" id="countSeg"></div></div>
+<div class="opt"><span>Sheet code</span><div class="code"><output id="codeOut"></output><button class="btn ghost sm" id="newBtn">New sheet</button>
+<p class="help">The same code always gives the same questions, so a whole class can work from one sheet.</p></div></div>
+<hr>
+<div class="step"><b>3</b>Use it</div>
+<div class="do">
+<button class="btn primary" id="printSheet">Print sheet</button>
+<button class="btn ghost" id="printAns">Print answers</button>
+<button class="btn ghost wide" id="printBoth">Print sheet and answers</button>
+<button class="btn amber wide" id="goPractice">Practise online</button>
+<button class="btn ghost wide" id="copyLink">Copy link to this sheet</button>
+</div>
+</aside>
+<div>
+<div class="tabs" id="tabs" role="tablist"><button role="tab" data-view="sheet">Worksheet</button><button role="tab" data-view="answers">Answers</button><button role="tab" data-view="practice">Practise online</button></div>
+<div class="view" id="sheetView"><div class="paper" id="sheetPaper"></div></div>
+<div class="view" id="ansView" hidden><div class="paper" id="ansPaper"></div></div>
+<div class="view" id="practiceView" hidden>
+<div class="result" id="result"><div class="big" id="resScore"></div><div><b id="resMsg"></b><p id="resSub"></p></div>
+<div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" id="retryWrong">Try the wrong ones again</button><button class="btn amber sm" id="newPractice">New questions</button></div></div>
+<div class="pbar"><div class="meter"><div><i id="meterFill"></i></div><span><span id="answered"></span><span id="timer">0:00</span></span></div><button class="btn primary sm" id="checkBtn">Check answers</button></div>
+<p class="tip"><span id="pnote"></span> Type fractions like 3/4 or 1 1/2, and powers with ^, like 3x^2. Press Enter to move to the next question.</p>
+<div class="pgrid" id="pgrid"></div>
+</div>
+</div>
+</div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<footer><div class="wrap">
+<div>© 2026 Joel Baker, Mr Baker's Maths</div>
+<div class="flinks"><a href="/#apps">Apps</a><a href="/worksheets.html">Worksheets</a><a href="/reviews.html">Reviews</a><a href="/games.html">Games</a><a href="/books.html">Books</a><a href="https://www.youtube.com/@mrbakersmaths">YouTube</a><a href="/support.html">Support</a><a href="mailto:hello@mrbakersmaths.com.au">Email</a></div>
+</div></footer>
+<script src="/js/maths-core.js"></script>
+<script src="/js/worksheets.js"></script>
+</body>
+</html>
