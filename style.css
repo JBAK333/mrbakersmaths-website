@@ -18,6 +18,10 @@ header>div{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;align-item
 nav{display:flex;flex-wrap:wrap;gap:4px}
 nav a{padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink)}
 nav a:hover{background:var(--bg);color:var(--brand)}
+nav a[aria-current=page]{background:#EEF4F0;color:var(--brand)}
+.crumb{color:var(--amber);text-decoration:none}.crumb:hover{text-decoration:underline}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}.jump a{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--brand);text-decoration:none}.jump a:hover{background:#EEF4F0}
+.levels .card h3{margin-top:0}.levels .actions{flex-wrap:wrap}
 
 /* Page body (support, privacy, books) */
 main{max-width:860px;margin:0 auto;padding:44px 24px 64px}
@@ -101,7 +105,10 @@ footer>div:not(.wrap){max-width:860px;margin:0 auto;padding:24px}
   .hero-art img,.hero-art .mark{transform:none!important}
   .feature{grid-template-columns:1fr}
   section{padding:44px 0}
-  nav a{padding:6px 9px}
+  nav{flex-wrap:nowrap;overflow-x:auto;width:100%;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -6px;padding-bottom:6px}
+  nav::-webkit-scrollbar{display:none}
+  header nav{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+  nav a{padding:6px 9px;white-space:nowrap;flex:0 0 auto}
 }
 
 /* Book covers */
@@ -120,3 +127,4 @@ footer>div:not(.wrap){max-width:860px;margin:0 auto;padding:24px}
 .ptile{width:64px;height:64px;border-radius:15px;flex:none;display:grid;place-items:center;background:var(--brand);color:var(--gold);font-weight:800;font-size:24px}
 
 .nw{white-space:nowrap}
+.levels .ptile{font-size:17px;letter-spacing:-.5px}
