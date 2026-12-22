@@ -70,7 +70,7 @@ section.alt .card{background:var(--bg)}
 .small-links a{font-size:14px;font-weight:600;margin-right:12px}
 
 /* Books */
-.book .series{font-size:12.5px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.6px;margin:0 0 4px}
+.book .series{font-size:11.5px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.3px;margin:0 0 4px}
 .book .sub{margin:2px 0 12px;color:var(--muted);font-size:15px}
 .book .narr{font-size:14px;color:var(--muted);margin:0 0 12px}
 .formats{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
@@ -118,3 +118,5 @@ footer>div:not(.wrap){max-width:860px;margin:0 auto;padding:24px}
 @media (max-width:420px){.book{grid-template-columns:76px 1fr;gap:14px}.cover{width:76px;height:114px}.cover.wb{height:98px}}
 
 .ptile{width:64px;height:64px;border-radius:15px;flex:none;display:grid;place-items:center;background:var(--brand);color:var(--gold);font-weight:800;font-size:24px}
+
+.nw{white-space:nowrap}
