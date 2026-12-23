@@ -147,7 +147,7 @@ h2[id],section[id]{scroll-margin-top:84px}
 .wslist .pdf{flex:none;font-size:14px;font-weight:700;color:var(--brand)}
 
 @media (max-width:760px){
-  .grid.two,.wslist{grid-template-columns:1fr}
+  .grid.two,.wslist{grid-template-columns:minmax(0,1fr)}
   header{position:static}
   header>div{padding-top:12px;padding-bottom:8px;gap:6px}
   nav{flex-wrap:wrap;overflow:visible;margin:0 -9px;width:calc(100% + 18px);padding-bottom:0}
@@ -155,3 +155,15 @@ h2[id],section[id]{scroll-margin-top:84px}
   nav a{padding:8px 9px}
   h2[id],section[id]{scroll-margin-top:16px}
 }
+
+/* Book status and main action */
+.book .soon{display:inline-block;white-space:nowrap;margin:0 0 12px;padding:2px 9px;border-radius:999px;background:#FDF1D3;color:#6E430B;font-size:12.5px;font-weight:600}
+.formats a.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.formats a.main:hover{background:var(--brand-2);border-color:var(--brand-2)}
+
+/* One card per SACE subject */
+.covers{display:flex;gap:10px;margin:0 0 16px}
+.covers .cover{flex:1 1 0;min-width:0;max-width:72px;width:auto;height:auto;aspect-ratio:96/124}
+.subject .series{font-size:12.5px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.3px;margin:0 0 4px}
+.group[id]{scroll-margin-top:84px}
+@media (max-width:760px){.group[id]{scroll-margin-top:16px}}
